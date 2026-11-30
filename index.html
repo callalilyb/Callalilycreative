@@ -1,22 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+    <!-- Page Metadata -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calla Lily Creative</title>
-    <meta name="description" content="Explore Calla Lily Creative, a portfolio featuring editorial design, audio projects, visual storytelling, and creative writing">
-    <!-- Week 11 Open Graph metadata for social sharing -->
-     <meta property="og:title" content="Calla Lily Creative | Portfolio">
-     <meta property="og:description" content="Explore a creative portfolio featuring editorial design, audio projects, visual storytelling, and writing.">
-     <meta property="og:image" content="https://callalilyb.github.io/Callalilycreative/images/og-preview.jpg">
-     <meta property="og:url" content="https://callalilyb.github.io/Callalilycreative/">
-     <meta property="og:type" content="website">
+    <meta name="description"
+        content="Explore Calla Lily Creative, a portfolio featuring editorial design, audio projects, visual storytelling, and creative writing">
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Calla Lily Creative | Portfolio">
+    <meta property="og:description"
+        content="Explore a creative portfolio featuring editorial design, audio projects, visual storytelling, and writing.">
+    <meta property="og:image" content="https://callalilyb.github.io/Callalilycreative/images/og-preview.jpg">
+    <meta property="og:url" content="https://callalilyb.github.io/Callalilycreative/">
+    <meta property="og:type" content="website">
 
-     <!-- note that og":image url is planned. It's not going to work until i get an image in here and name it og-preview.jpg. -->
     <link rel="stylesheet" href="css/styles.css">
 
     <!-- Added this line in between title and link to fix Lighthouse SEO issue: Document does not have a meta description. -->
-    
+
     <style>
         a {
             display: inline-block;
@@ -24,8 +27,8 @@
         }
     </style>
 
-    <!-- Now i will write the structured data for w11 assignment -->
-<script type="application/ld+json">
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "ProfilePage",
@@ -41,87 +44,89 @@
 </script>
 
 </head>
+
 <body>
 
     <a href="#main-content" class="visually-hidden skip-link">Skip to main content</a>
     <!-- tested skip link in chrome. looks good.  -->
-     <!-- nov. 16 updating skip link. .visually-hidden class hides the link visually, but doesn't remove it from keyboard navigation for screen readers. 
+    <!-- nov. 16 updating skip link. .visually-hidden class hides the link visually, but doesn't remove it from keyboard navigation for screen readers. 
       .skip-link for styling when it is focused with the keyboard. -->
 
-<header> 
-<a href="index.html">Calla Lily Creative</a>
+    <!-- Header and Main Navigation -->
+    <header>
+        <a href="index.html">Calla Lily Creative</a>
 
-    <nav aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a href="visual.html">Visual</a>
-        <a href="audio.html">Audio</a>
-        <a href="writing.html">Writing</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-    </nav>
-
-<!-- here is my navigation bar -->
-
-</header>
-
-<main id="main-content">
-
-    <!-- This is a skip link. the href will point to the element with matching id.  -->
-    <section class="hero" aria-labelledby="welcome-heading">
-       
-        <h1 id="welcome-heading">Hi, I'm <span class="accent">Calla Lily</span></h1>
-        <!-- added a span here to highlight my name with the accent colour -->
-        <p>Welcome to my creative space.</p>
-
-        <!-- this is my large hero banner with welcome text. -->
-    
-    </section>
-
-    <section class="featured" aria-labelledby="featured-heading">
-        <h2 id="featured-heading">Featured Work</h2>
-        <article>
-            <h3>In Season Magazine</h3>
-            <p>An editorial design project exploring seasonal storytelling through photography, typography, and magazine layout.</p>
-            <p>Explore more of my <a href="visual.html">visual design projects</a></p>
-            <img src="images/InSeasonCover.jpg"
-        alt="Cover of In Season, a seasonal lifestyle magazine"
-        width="1050"
-        height="1800">
-        </article>
-        
-        <article class="featured-highlight">
-            <h3>Cradled Beneath Our Feet</h3>
-            <p>An audio documentary exploring the forgotten history of Ottawa's Barrack Hill Cemetery, examining urban expansion, historical erasure, and the ethics of preserving burial sites.</p>
-        <p>Discover more of my <a href="audio.html">audio storytelling projects</a></p>
-            <img src="images/BarrackHill.jpeg"
-        alt="Sunlit sculpture surrounded by buildings in downtown Ottawa, where old burial site used to be"
-        width="1056"
-        height="1408">
-        </article>
-        <article>
-            <h3>Indigenous Futurism &amp; Visual Representation</h3>
-            <p>An analysis of Indigenous Futurism though Meryl McMaster's Ancestral photography series.</p>
-            <img src="images/IndigenousFuturismPic-1.jpg"
-        alt="First page of an academic essay analyzing Indigenous Futurism in Meryl McMaster's Ancestral photography series"
-        width="2550"
-        height="3300">
-        </article>
-    </section>
-    
-    <!-- these are my featured project cards. they will have image and caption. -->
-
-</main>
-    
-<footer>
-    <p>&copy; 2026 Calla Lily Creative. All rights reserved.</p>
-    <nav aria-label="Social media">
-        <a href="#">Instagram</a>
-    </nav>
-</footer>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="visual.html">Visual</a>
+            <a href="audio.html">Audio</a>
+            <a href="writing.html">Writing</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
 
 
-<!-- At this point I have run the code through html validator. No errors or warnings! -->
+    </header>
 
- 
+    <main id="main-content">
+
+        <!-- This is a skip link. the href will point to the element with matching id.  -->
+        <section class="hero" aria-labelledby="welcome-heading">
+
+            <h1 id="welcome-heading">Hi, I'm <span class="accent">Calla Lily</span></h1>
+            <!-- added a span here to highlight my name with the accent colour -->
+            <p>Welcome to my creative space.</p>
+
+            <!-- this is my large hero banner with welcome text. -->
+
+        </section>
+
+        <!-- Featured Work Section -->
+        <section class="featured" aria-labelledby="featured-heading">
+            <h2 id="featured-heading">Featured Work</h2>
+            <article>
+                <h3>In Season Magazine</h3>
+                <p>An editorial design project exploring seasonal storytelling through photography, typography, and
+                    magazine layout.</p>
+                <p>Explore more of my <a href="visual.html">visual design projects</a></p>
+                <img src="images/in-season-cover.jpg" alt="Cover of In Season, a seasonal lifestyle magazine"
+                    width="1050" height="1800">
+            </article>
+
+            <article class="featured-highlight">
+                <h3>Cradled Beneath Our Feet</h3>
+                <p>An audio documentary exploring the forgotten history of Ottawa's Barrack Hill Cemetery, examining
+                    urban expansion, historical erasure, and the ethics of preserving burial sites.</p>
+                <p>Discover more of my <a href="audio.html">audio storytelling projects</a></p>
+                <img src="images/barrack-hill.jpeg"
+                    alt="Sunlit sculpture surrounded by buildings in downtown Ottawa, where old burial site used to be"
+                    width="1056" height="1408">
+            </article>
+            <article>
+                <h3>Indigenous Futurism &amp; Visual Representation</h3>
+                <p>An analysis of Indigenous Futurism though Meryl McMaster's Ancestral photography series.</p>
+                <img src="images/indigenous-futurism-1.jpg"
+                    alt="First page of an academic essay analyzing Indigenous Futurism in Meryl McMaster's Ancestral photography series"
+                    width="2550" height="3300">
+            </article>
+        </section>
+
+        <!-- these are my featured project cards. they will have image and caption. -->
+
+    </main>
+
+    <!-- Footer and Social Media -->
+    <footer>
+        <p>&copy; 2026 Calla Lily Creative. All rights reserved.</p>
+        <nav aria-label="Social media">
+            <a href="#">Instagram</a>
+        </nav>
+    </footer>
+
+
+    <!-- At this point I have run the code through html validator. No errors or warnings! -->
+
+
 </body>
+
 </html>
