@@ -173,3 +173,6 @@ W3C CSS validation:
 styles.css
 parse error in :root, highlighting ---color-text: #111111 there are three hyphens. Line 22.
 Typo fixed, no more errors found! green light.
+
+=====SCREENSHOT FOR WEEK 12 ASSIGNMENT===== 
+! [HTML validator screenshot](images/screenshots/week12-check.jpg)
