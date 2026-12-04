@@ -176,3 +176,22 @@ Typo fixed, no more errors found! green light.
 
 =====SCREENSHOT FOR WEEK 12 ASSIGNMENT===== 
 ! [HTML validator screenshot](images/screenshots/week12-check.jpg)
+
+
+=====WEEK 12 WRITTEN SELF-AUDIT=====
+
+Squint test: The large hero heading immediately attracts attention and establishes a clear focal point. However, the active and previously visited navigation links shared the same red colour, which made it difficult to distinguish the current page.
+
+Contrast: The limited red, black, and white colour palette creates strong and clear contrast. The accent colour effectively emphasizes important content, however at first its use in the navigation was inconsistent and confusing.
+
+Alignment: This website generally uses left-aligned content, however the left edge of the website name in the header appears a bit misaligned with the hero heading and intro text.
+
+Proximity: There is a fair amount of empty space between the navigation and hero content. Although this whitespace contributes to the minimal editorial aesthetic, I will consider if I could make the spacing more intentional.
+
+Summary of fixes:
+==Correct the red nav links so that only the current page is highlighted when idle. (hierarchy)
+==Align the header branding with the hero content (alignment)
+==Assess and consider reducing the vertical whitespace in the hero section.
+
+
+
