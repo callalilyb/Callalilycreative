@@ -213,8 +213,7 @@ header>a:focus-visible {
 /* featured work section */
 
 .featured {
-  padding: calc(var(--space-lg) * 2) 0;
-  /* this gives original 4rem spacing while still using established spacing scale. */
+  padding: var(--space-xl) 0;
 }
 
 .featured h2 {
@@ -349,13 +348,15 @@ img {
 .about-background h2 {
   font-size: var(--font-heading);
   line-height: 1.1;
-  margin-bottom: 2.5rem;
+  margin-bottom: var(--space-lg);
 }
 
 .about-background h3 {
   font-size: var(--font-heading);
-  margin: var(--space-lg) 0 0.5rem;
+  margin: var(--space-lg) 0 var(--space-xs);
 }
+
+/* replacing margin with 0.75rem spacing token in about h3 */
 
 .about-background p {
   max-width: 65ch;
@@ -418,7 +419,7 @@ form button:focus-visible {
 table {
   width: 100%;
   border-collapse: collapse;
-  margin: var(--space-lg) 0 calc(var(--space-lg) * 2);
+  margin: var(--space-lg) 0 calc(var(--space-lg) 0 var(--space-xl);
 }
 
 table caption {
