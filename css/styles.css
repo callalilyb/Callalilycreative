@@ -426,7 +426,7 @@ form button {
   transition: background-color 200ms ease-out;
 }
 
-form button:hover {
+form button:hover,
 form button:focus-visible {
   background-color: var(--color-accent);
 }
@@ -515,6 +515,7 @@ a:focus-visible {
 
   .featured article,
   .project {
-    transition: none !important;
+    transform: none !important;
+}
 }
 /* when reduced motion is enabled: smooth scrolling stops, cards don't lift, hover and keyboard focus indicators stay visible. */
