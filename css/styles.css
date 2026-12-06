@@ -231,6 +231,7 @@ header>a:focus-visible {
   color: var(--card-text);
   padding: var(--space-lg);
   margin-bottom: var(--space-md)
+  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
 }
 
 .featured article.featured-highlight {
@@ -409,9 +410,11 @@ form button {
   font: inherit;
   font-weight: var(--font-weight-semibold);
   cursor: pointer;
+  transition: background-color 200ms ease-out;
 }
 
 form button:hover {
+form button:focus-visible {
   background-color: var(--color-accent);
 }
 
@@ -487,6 +490,7 @@ a:visited {
   color: var(--color-accent);
 }
 
-a:hover {
+a:hover,
+a:focus-visible {
   text-decoration: underline;
 }
