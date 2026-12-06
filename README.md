@@ -206,6 +206,6 @@ While playhing around with the alignment rules, I noticed that the featured card
 
 Reduced motion test: I turned the reduced motion setting ON on my macbook and tested. At first it did not work, but there was just a typo. Fixed the typo and the featured cards no longer lift when hovered-on. The shadow is still there. Tab-clicking through the links works
 
-
+Week 13 Css Validator check: no errors, no warnings
 
 

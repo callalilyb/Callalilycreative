@@ -231,7 +231,7 @@ header>a:focus-visible {
   color: var(--card-text);
   padding: var(--space-lg);
   transition: transform 200ms ease-out, box-shadow 200ms ease-out;
-  margin-bottom: var(--space-md)
+  margin-bottom: var(--space-md);
 }
 
 .featured article:hover,
@@ -500,6 +500,7 @@ a:visited {
 a:hover,
 a:focus-visible {
   text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 @media (prefers-reduced-motion: reduce) {
