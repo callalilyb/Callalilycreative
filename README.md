@@ -194,4 +194,16 @@ Summary of fixes:
 ==Assess and consider reducing the vertical whitespace in the hero section.
 
 
+====WEEK 12 WEB STYLES=====
+
+For this week in Web Styles, my main focus was consolidatinga all of my spacing, text, colour rules etc. I also played a bit with the alignment on my home page and interior pages, before settling on what I have now which suits the creative direction I would like for the site. 
+
+! [week12-screenshot] (images/screenshots/week12-screenshot.jpg)
+! [alignment-about-before] (images/screenshots/alignment-about-before.jpg)
+
+In these screenshots here, you can see how the alignment looked throughout this process. You can see that it is very wide. 
+While playhing around with the alignment rules, I noticed that the featured cards on my homepage were very large and stacked vertically, which was not what I wanted at all. I realized that it was due to a nesting error in my nav rule and fixed it, so now the cards are smaller and placed in 3 columns as I originally intended. 
+
+
+
 

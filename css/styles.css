@@ -151,12 +151,14 @@ nav {
     font-weight: var(--font-weight-semibold);
     text-transform: uppercase;
     letter-spacing: 0.05em;
+    transition: color 200ms ease-out;
 
     &:visited {
       color: var(--color-text);
     }
 
-    &:hover {
+    &:hover, 
+    &:focus-visible {
       color: var(--color-accent);
     }
 
@@ -293,7 +295,7 @@ img {
 /* Interior page introductions. */
 
 .page-intro {
-  padding: var(--space-xl) 0;
+  padding: var(--space-xl);
 }
 
 .page-intro h1 {
@@ -478,6 +480,7 @@ table tfoot {
 
 a {
   color: var(--color-accent);
+  transition: color 200ms ease-out;
 }
 
 a:visited {
