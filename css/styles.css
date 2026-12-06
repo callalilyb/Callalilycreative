@@ -335,6 +335,13 @@ img {
   background-color: var(--color-surface);
   padding: var(--space-lg);
   margin-bottom: var(--space-md);
+  transition: transforrm 200ms ease-out, box-shadow 200ms ease-out;
+}
+
+.project:has(a:hover),
+.project:has(a:focus-visible) {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
 }
 
 .project h3 {
