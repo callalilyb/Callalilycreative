@@ -156,7 +156,11 @@ nav {
       color: var(--color-text);
     }
 
-    &: focus-visible {
+    &:hover {
+      color: var(--color-accent);
+    }
+
+    &:focus-visible {
       outline: 2px solid var(--color-accent);
       outline-offset: 4px;
     }
@@ -165,6 +169,7 @@ nav {
       color: var(--color-accent);
     }
   }
+}
 
 header>a:focus-visible {
   outline: 2px solid var(--color-accent);
