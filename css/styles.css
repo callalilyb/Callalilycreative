@@ -236,6 +236,11 @@ header>a:focus-visible {
   --card-text: var(--color-background);
 }
 
+.featured article. featured-highlight a {
+  color: var(--card-text);
+}
+/* making the link on the acccent card white so that it passes contrast check. */
+
 /* I did use chatgpt to figure out how to write out this attribute! */
 /* here, only the variable is changed, and the original component rule alters the styling automatically */
 
