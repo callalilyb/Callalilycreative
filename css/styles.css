@@ -303,7 +303,7 @@ img {
 /* styling project cards in Portfolio project sections */
 
 .portfolio-work {
-  padding: var(--space-xl);
+  padding: var(--space-xxl) 0;
 }
 
 .portfolio-work h2 {
@@ -336,7 +336,7 @@ img {
 /* for this part I had chatgpt make me a list of each property to style. */
 
 .about-background {
-  padding: var(--space-xl);
+  padding: var(--space-xl) 0;
   max-width: 55rem;
 }
 
