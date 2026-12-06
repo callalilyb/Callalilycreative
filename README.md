@@ -204,6 +204,8 @@ For this week in Web Styles, my main focus was consolidatinga all of my spacing,
 In these screenshots here, you can see how the alignment looked throughout this process. You can see that it is very wide. 
 While playhing around with the alignment rules, I noticed that the featured cards on my homepage were very large and stacked vertically, which was not what I wanted at all. I realized that it was due to a nesting error in my nav rule and fixed it, so now the cards are smaller and placed in 3 columns as I originally intended. 
 
+Reduced motion test: I turned the reduced motion setting ON on my macbook and tested. At first it did not work, but there was just a typo. Fixed the typo and the featured cards no longer lift when hovered-on. The shadow is still there. Tab-clicking through the links works
+
 
 
 

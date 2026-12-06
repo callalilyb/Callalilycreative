@@ -245,7 +245,7 @@ header>a:focus-visible {
   --card-text: var(--color-background);
 }
 
-.featured article. featured-highlight a {
+.featured article.featured-highlight a {
   color: var(--card-text);
 }
 /* making the link on the acccent card white so that it passes contrast check. */
@@ -322,7 +322,7 @@ img {
 /* styling project cards in Portfolio project sections */
 
 .portfolio-work {
-  padding: var(--space-xxl) 0;
+  padding: var(--space-xl) 0;
 }
 
 .portfolio-work h2 {
@@ -335,12 +335,12 @@ img {
   background-color: var(--color-surface);
   padding: var(--space-lg);
   margin-bottom: var(--space-md);
-  transition: transforrm 200ms ease-out, box-shadow 200ms ease-out;
+  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
 }
 
 .project:has(a:hover),
 .project:has(a:focus-visible) {
-  transform: translateY(-4px);
+  transform: translate(0, -4px);
   box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
 }
 
@@ -489,7 +489,8 @@ table tfoot {
 
 a {
   color: var(--color-accent);
-  transition: color 200ms ease-out;
+  text-underline-offset: 2px;
+  transition: color 200ms ease-out, text-underline-offset 200ms ease-out;
 }
 
 a:visited {
