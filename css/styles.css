@@ -288,7 +288,7 @@ img {
 /* Interior page introductions. */
 
 .page-intro {
-  padding: calc(var(--space-lg) + var(--space-xl)) 0 var(--space-xl);
+  padding: var(--space-xl);
 }
 
 .page-intro h1 {
@@ -308,7 +308,7 @@ img {
 /* styling project cards in Portfolio project sections */
 
 .portfolio-work {
-  padding: var(--space-xl) 0 calc(var(--space-lg) + var(--space-xl));
+  padding: var(--space-xl);
 }
 
 .portfolio-work h2 {
@@ -341,7 +341,7 @@ img {
 /* for this part I had chatgpt make me a list of each property to style. */
 
 .about-background {
-  padding: var(--space-xl) 0 calc(var(--space-lg) + var(--space-xl));
+  padding: var(--space-xl);
   max-width: 55rem;
 }
 
@@ -419,7 +419,7 @@ form button:focus-visible {
 table {
   width: 100%;
   border-collapse: collapse;
-  margin: var(--space-lg) 0 calc(var(--space-lg) 0 var(--space-xl);
+  margin: var(--space-lg) 0 var(--space-xl);
 }
 
 table caption {
