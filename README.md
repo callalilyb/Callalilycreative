@@ -210,12 +210,17 @@ Week 13 Css Validator check: no errors, no warnings
 
 ========WEEK 13 WEB COMPONENTS=========
 
-HTML check
+HTML check for audio.html
 
 warning 1: typo, duplicate closing tag. Fixed.
 
 warning 2: setting both allow scripts and allow same origin is not recommended because it effectively enables an embedded page to break out of all sandboxing. 
 
 Q: Do i need to worry about this?
+
+about.html audit: no errors or warnings
+contact.html audit: no errors no warnings
+visual.html audit: no errors no warnings
+writing.html audit: no errors no warnings
 
 
