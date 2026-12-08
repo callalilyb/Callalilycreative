@@ -208,4 +208,14 @@ Reduced motion test: I turned the reduced motion setting ON on my macbook and te
 
 Week 13 Css Validator check: no errors, no warnings
 
+========WEEK 13 WEB COMPONENTS=========
+
+HTML check
+
+warning 1: typo, duplicate closing tag. Fixed.
+
+warning 2: setting both allow scripts and allow same origin is not recommended because it effectively enables an embedded page to break out of all sandboxing. 
+
+Q: Do i need to worry about this?
+
 
