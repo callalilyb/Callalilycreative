@@ -516,6 +516,32 @@ a:focus-visible {
   border: 0;
 }
 
+/* Week 13 FAQ widgets */
+
+.faq {
+  margin-top: 3rem;
+}
+
+.faq details {
+  padding: 1rem;
+  margin-botttom: 1rem;
+  background-color: var(--color-surface);
+  border-radius: 0.25rem;
+}
+
+.faq summary {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.faq details details {
+  margin-top: 1rem;
+  padding-left: 1rem;
+  border-left: 2px solid var(--color-accent);
+}
+
+
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
