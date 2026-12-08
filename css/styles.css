@@ -503,6 +503,19 @@ a:focus-visible {
   text-underline-offset: 4px;
 }
 
+/* Week 13 Responsive video embed */
+
+.video-container {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.video-container iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
