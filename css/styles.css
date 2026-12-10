@@ -175,8 +175,7 @@ nav {
 
     &[aria-current="page"] {
       color: var(--color-accent);
-      text-decoration: underline;
-      text-underline-offset: 0.25rem;
+      font-weight: 800;
     }
   }
 }
