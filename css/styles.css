@@ -421,6 +421,8 @@ form textarea {
   border: 1px solid var(--color-muted);
   border-radius: 0;
   font: inherit;
+  background-color: var(--color-background);
+  color: var(--color-text);
 }
 
 form fieldset {
@@ -533,7 +535,7 @@ a:focus-visible {
 /* Week 13 FAQ widgets */
 
 .faq {
-  margin-top: 3rem;
+  margin-top: var(--space-xl);
 }
 
 .faq details {
@@ -546,11 +548,13 @@ a:focus-visible {
 .faq summary {
   font-weight: bold;
   cursor: pointer;
+  min-height: 2.75rem;
+  padding-block: var(--space-xs);
 }
 
 .faq details details {
-  margin-top: 1rem;
-  padding-left: 1rem;
+  margin-top: var(--space-sm);
+  padding-left: var(--space-sm);
   border-left: 2px solid var(--color-accent);
 }
 
