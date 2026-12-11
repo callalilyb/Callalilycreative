@@ -223,4 +223,29 @@ contact.html audit: no errors no warnings
 visual.html audit: no errors no warnings
 writing.html audit: no errors no warnings
 
+=======                      ======
+======= CSS FINAL REFLECTION ======
+=======                      =======
 
+In developing this personal portfolio website, my intention was to create an online space with a minimalist, editorial aesthetic that would emphasize the creative work itself more than anything, with a cohesive and modern interface. I wanted the site to feel contemp;orary and engaging, without compromising readability, functionality, or accessibility. I achieved this through a very restrained colour palette, bold typography, generous negative space, and a consistent visual hierarchy across all the internal pages.
+
+One of the most significant improvements to my website since the midterm was the development of CSS custom properties. Establishing a consistent system for colour, typography, spacing, and transitions allowed me to really approach working on the website with a cohesive design system, rather than a collection of individually-styled pages. I appreciated how semantic colour variables allowed me to create a dark mode theme without duplicating my existing component styles.
+
+Throughout this process, I made several adjustments based on visual evaluation and creative direction, accessibility testing and troubleshooting feedback. For example, I darkened my original red accent colour to improve contrast while maintaining the website/brand's visual identity. I also continuously refined the spacing and alignment to create more visual cohesion. During final testing I noticed that the navigation did not clearly communicate which page the user was visiting, as I had intended. I resolved this by correcting my CSS selectors and introducing a combination of both colour and font weight, ensuring that the distinction did not rely on colour alone, for accessibility purpose.
+
+I also wanted motion to complement the editorial and minimalist aesthetic without becoming distracting. I introduced very subtle transitions and transform-based hover effects that will still respect users' reduced-motion settings. 
+
+My final testing involved responsive browser emulation, where I tested the site on my mobile device, as well as on the computer with 5 different viewport sizes. I tested for keyyboard navigation, light and dark mode, 200% browswer zoom and reduced-motion. I also confirmed the availability of captions on my embedded documentary in the Audio page. My final CSS validation on VS Code and on W3C returned no errors or warnings. 
+
+In reflecting, this project has encouraged me to consider accessibility and aesthetics as complementaray aspects of web design reather than competing priorities. Further, my understanding of CSS has developed incredibly throughout this semester, from beginning with absolutely no experience or background knowledte whatsoever. I believe that I also managed to use online resources and AI to really learn effectively outside of class hours, too, which has been really neat. A notable area of learning for me has been in learning how intentional, reusable styling decisions can not only improve the visual experience and development of a website, but the maintenance of a website as well.
+
+---Manual Accessibility and responsive testing---
+Responsive layout (Chrome DevTools, 320-1440px): PASS
+Real-device testing (physical mobile phone): PASS
+Colour contrast (phone and laptop): PASS
+Keyboard accessibility, navigation across all pages (laptop): PASS
+Zoom and scaling (200% zoom on laptop across all pages): PASS
+Reduced motion (DevTools, enabled/disabled): PASS
+Touch targets (mobile): PASS
+Video captions (mobile and desktop): PASS
+CSS validation (VS Code and W3C CSS Validator): 0 errors, 0 warnings
