@@ -9,6 +9,12 @@ body {
   font-family: Helvetica, Arial, sans-serif;
   font-size: var(--font-body);
   line-height: 1.6;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  grid-template-columns: minmax(0, 1fr);
 }
 
 /* 1 rem font size is relative, required for mid term assi. */
@@ -92,10 +98,6 @@ form button:focus-visible {
 
 /* there are more specific rules further down here which can override the universal rule. indicators should remain visible though. */
 
-body {
-  background-color: var(--color-background);
-  color: var(--color-text);
-}
 
 /* I told chatgpt that I want this website to scroll very smoothly to have an editorial look. It suggested this SCROLL-BEHABIOR:SMOOTH. So that's where I learned it, for full transparency. */
 /* smooth scrolling */
@@ -103,16 +105,6 @@ html {
   scroll-behavior: smooth;
 }
 
-/* using Emmett suggestions as well. */
-
-
-/* layout for the main page */
-body {
-  min-height: 100vh;
-  display: grid;
-  grid-template-rows: auto 1fr auto;
-  grid-template-columns: minmax(0, 1fr);
-}
 
 /* wide page spacing */
 /* grid requirement for css midterm */
