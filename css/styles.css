@@ -144,7 +144,7 @@ nav {
     color: var(--color-text);
     text-decoration: none;
     font-size: var(--font-body);
-    font-weight: var(--font-weight-semibold);
+    font-weight: 400;
     text-transform: uppercase;
     letter-spacing: 0.05em;
     transition: color var(--transition-standard);
@@ -152,7 +152,7 @@ nav {
     align-items: center;
     min-height: 2.75rem;
     min-width: 2.75rem;
-  }
+  
 
     &:visited {
       color: var(--color-text);
@@ -167,14 +167,15 @@ nav {
       outline: 2px solid var(--color-accent);
       outline-offset: 4px;
     }
-
-    &[aria-current="page"] {
-      color: var(--color-accent);
-      font-weight: 800;
-    }
   }
 }
 
+/* highlight current navigation page  */
+
+header nav a[aria-current="page"] {
+  color: var(--color-accent);
+  font-weight: 700;
+}
 
 header>a:focus-visible {
   outline: 2px solid var(--color-accent);
