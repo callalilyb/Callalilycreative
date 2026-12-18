@@ -503,6 +503,8 @@ a {
   color: var(--color-accent);
   text-underline-offset: 2px;
   transition: color var(--transition-standard), text-underline-offset var(--transition-standard);
+  display: inline-block;
+  padding: 0.5rem;
 }
 
 a:visited {
