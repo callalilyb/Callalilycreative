@@ -127,7 +127,7 @@ SEO and Desktop selected. score: 100/100
 
 ##SCREENSHOTS FOR WEEK 11 ASSIGNMENT
 
-![Schema validator screenshot](images/screenshots/Schema-Validator_CallaLilyCreative.jpg)
+![schema validator screenshot](images/screenshots/schema-Validator_CallaLilyCreative.jpg)
 
 ![Lighthouse SEO check 1](images/screenshots/SEO-check_CallaLilyCreative.jpg)
 
