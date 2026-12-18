@@ -249,3 +249,14 @@ Reduced motion (DevTools, enabled/disabled): PASS
 Touch targets (mobile): PASS
 Video captions (mobile and desktop): PASS
 CSS validation (VS Code and W3C CSS Validator): 0 errors, 0 warnings
+
+-------Dec. 18: Working on Web Components final--------
+
+Addressing instructor feedback on the POST method in my contact form:
+
+    The contact form uses the POST method because it is supposed to submit user-provided information, rather than retrieve existing content. POST sends form data in the request body, rather than appending it to the URL as query.
+
+    The form shows semantic html, accessible labels, appropriate input types, and native form validation. Upon researching a bit, I learned that GitHub provides 'static' hosting, which means that a separate service would be required to receive and process the form submissions; this is a current limitation of my contact form at the moment that does inhibit its very functionality.
+
+
+    

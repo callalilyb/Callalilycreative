@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <style>
+      .cls-1 {
+        font-size: 30.9px;
+      }
+
+      .cls-1, .cls-2 {
+        fill: #231f20;
+        font-family: P22Eaglefeather-Regular, 'P22 Eaglefeather';
+      }
+
+      .cls-2 {
+        font-size: 13.07px;
+        stroke: #231f20;
+        stroke-miterlimit: 10;
+        stroke-width: .03px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1:_C" data-name="Layer 1: C">
+    <text class="cls-1" transform="translate(8.08 25.89) scale(.75 1)"><tspan x="0" y="0">C</tspan></text>
+  </g>
+  <g id="Layer_2:_B" data-name="Layer 2: B">
+    <text class="cls-2" transform="translate(15.63 22.94) scale(.75 1)"><tspan x="0" y="0">B</tspan></text>
+  </g>
+</svg>
