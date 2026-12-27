@@ -233,9 +233,21 @@ header>a:focus-visible {
   --card-text: var(--color-text);
   background-color: var(--card-background);
   color: var(--card-text);
-  padding: var(--space-lg);
-  transition: transform var(--transition-standard), box-shadow var(--transition-standard);
+  padding: var(--space-md);
+  transition: transform var(--transition-standard),
+    box-shadow var(--transition-standard);
   margin-bottom: var(--space-md);
+  display: flex;
+  flex-direction: column;
+}
+
+.featured article p:last-child {
+  margin-top: auto;
+  margin-bottom: 0;
+}
+
+.featured article a:focus-visible {
+  outline-color: var(--card-text);
 }
 
 .featured article:hover,
@@ -293,7 +305,10 @@ img {
 /* featured project images */
 .featured article img {
   width: 100%;
+  aspect-ratio: 16 / 9;
   height: auto;
+  object-fit: cover;
+  object-position: center;
   margin-bottom: var(--space-md);
 }
 
